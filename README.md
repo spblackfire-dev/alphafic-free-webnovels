@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-11-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-11-12-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,18 +13,16 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [Betrayed by Family, I Faked My Death and Left](https://www.alphafic.com/reader?book=onio_betrayed_by_family_i_faked_my_death_118&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [Bright Moon, Gentle Breeze](https://www.alphafic.com/reader?book=onio_bright_moon_gentle_breeze_119&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Wren
+- **Author**: Clara
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: I stood at the airport exit, letting the icy wind bite at the nape of my neck.
+- **Storyline**: Two simple urns rested beside each other—Grandma Collins and little Emma Carter. The final souls in this world who had truly cherished Eleanor Reed.
 
-Five years.
+Her tears had ceased flowing long ago.
 
-This city had transformed into something I barely recognized, only the ghosts of my memories lingered in the same old corners.
-
-My phone buzzed in my coat po...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_betrayed_by_family_i_faked_my_death_118&utm_source=github&utm_medium=daily_spotlight)**
+Yet the breaking news flashed across screens, announcing tha...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_bright_moon_gentle_breeze_119&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
