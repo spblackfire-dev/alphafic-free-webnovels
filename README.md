@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-12-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-11-13-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,20 +13,18 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [Bright Moon, Gentle Breeze](https://www.alphafic.com/reader?book=onio_bright_moon_gentle_breeze_119&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [Addicted to Cheating? Dump Him and Move On](https://www.alphafic.com/reader?book=onio_addicted_to_cheating_dump_him_and_m_114&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Clara
+- **Author**: Calista
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: Two simple urns rested beside each other—Grandma Collins and little Emma Carter. The final souls in this world who had truly cherished Eleanor Reed.
+- **Storyline**: "Amelia, are you certain about the identity dissolution? Once processed, you’ll vanish—your career, all your achievements, erased."
 
-Her tears had ceased flowing long ago.
-
-Yet the breaking news flashed across screens, announcing tha...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_bright_moon_gentle_breeze_119&utm_source=github&utm_medium=daily_spotlight)**
+Inside the sleek sedan, the elegant woman glanced down at the contract in her hands. With deliberate calm, she signed...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_addicted_to_cheating_dump_him_and_m_114&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
-## 📑 Binge-Worthy Library Index (297 Complete Stories)
+## 📑 Binge-Worthy Library Index (303 Complete Stories)
 
 | # | Novel Title | Genre | Free Reading Link | Local Markdown Dossier |
 | :---: | :--- | :--- | :---: | :---: |
@@ -327,6 +325,12 @@ Yet the breaking news flashed across screens, announcing tha...
 | 295 | **On Our Anniversary, He Became Another Woman's Husband for a Day** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_on_our_anniversary_he_became_ano_657&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_on_our_anniversary_he_became_ano_657/README.md) |
 | 296 | **My Husband's Secretary Called Me a Mistress** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_husbands_secretary_called_me__658&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_husbands_secretary_called_me__658/README.md) |
 | 297 | **Never Fall in Love again** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_never_fall_in_love_again_659&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_never_fall_in_love_again_659/README.md) |
+| 298 | **The Wife Who Lost Me** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_wife_who_lost_me_661&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_wife_who_lost_me_661/README.md) |
+| 299 | **One Night with My Bestie's Man** | Forbidden Romance (5🌶️) | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_one_night_with_my_besties_man_662&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_one_night_with_my_besties_man_662/README.md) |
+| 300 | **HER CEO EX HUSBAND** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_her_ceo_ex_husband_663&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_her_ceo_ex_husband_663/README.md) |
+| 301 | **My Wife Is A Billionaire** | Werewolf & Shifter | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_wife_is_a_billionaire_664&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_wife_is_a_billionaire_664/README.md) |
+| 302 | **At My Husband's Funeral, I Gave His Love My Inheritance** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_at_my_husbands_funeral_i_gave_hi_665&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_at_my_husbands_funeral_i_gave_hi_665/README.md) |
+| 303 | **My Sweet, Tyrant Lycan Mate** | Werewolf & Shifter | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_sweet_tyrant_lycan_mate_666&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_sweet_tyrant_lycan_mate_666/README.md) |
 
 ---
 
