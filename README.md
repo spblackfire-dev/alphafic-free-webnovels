@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-13-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-11-14-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,14 +13,18 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [Addicted to Cheating? Dump Him and Move On](https://www.alphafic.com/reader?book=onio_addicted_to_cheating_dump_him_and_m_114&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [After 99 Poverty Tests, I Became a Billionaire](https://www.alphafic.com/reader?book=onio_after_99_poverty_tests_i_became_a_b_115&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Calista
+- **Author**: Elara
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: "Amelia, are you certain about the identity dissolution? Once processed, you’ll vanish—your career, all your achievements, erased."
+- **Storyline**: Isabella Sterling studied me with assessing eyes.
 
-Inside the sleek sedan, the elegant woman glanced down at the contract in her hands. With deliberate calm, she signed...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_addicted_to_cheating_dump_him_and_m_114&utm_source=github&utm_medium=daily_spotlight)**
+She pushed a real estate purchase agreement across the polished table.
+
+"Ethan Carter, I truly adore this property."
+
+"I've already made the initial deposit. You'll handle the remaining six million m...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_after_99_poverty_tests_i_became_a_b_115&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
