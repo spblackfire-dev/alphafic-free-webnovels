@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-19-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-11-20-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,12 +13,18 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [Broke Off Six Years with an Unfaithful Partner](https://www.alphafic.com/reader?book=onio_broke_off_six_years_with_an_unfaith_120&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [Diary of a Spirit: My Family's Remorse](https://www.alphafic.com/reader?book=onio_diary_of_a_spirit_my_familys_remors_121&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Iris
+- **Author**: Mae
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: When Lucas and his supposed distant cousin Seraphina fed each other champagne mouth-to-mouth, my stomach clenched so hard I thought I’d vomit. The ballroom buzzed with scandalized murmurs, my cheeks went bone-white, but Lucas didn’t even blink—in fac...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_broke_off_six_years_with_an_unfaith_120&utm_source=github&utm_medium=daily_spotlight)**
+- **Storyline**: The summer I turned four, my sister and I were playing by the creek.
+
+My sister lost her footing and tumbled into the water.
+
+I stretched out my hand to pull her back, but I slipped and fell in too.
+
+The current was fierce, and the water filled my mo...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_diary_of_a_spirit_my_familys_remors_121&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
