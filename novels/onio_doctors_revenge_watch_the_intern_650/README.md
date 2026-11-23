@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "I never expected it, William, my boyfriend, and that cunning intern, Lucy, scheming together to destroy me. A single misdiagnosis from Lucy took a patient's life, and they pinned the blame on me. The grieving family burst into my home, beating me to death, but just when I thought it was the end... I woke up. Right back at the start."
+> "I never expected it, William, my boyfriend, and that cunning intern, Lucy, scheming together to destroy me. A single misdiagnosis from Lucy took a patient's life, and they pinned the blame on me. The grieving family burst into my home, beating me to"
 
 ---
 
 ## 📝 Story Synopsis
-I never expected it, William, my boyfriend, and that cunning intern, Lucy, scheming together to destroy me. A single misdiagnosis from Lucy took a patient's life, and they pinned the blame on me. The grieving family burst into my home, beating me to death, but just when I thought it was the end... I woke up. Right back at the start.
+I never expected it, William, my boyfriend, and that cunning intern, Lucy, scheming together to destroy me. A single misdiagnosis from Lucy took a patient's life, and they pinned the blame on me. The grieving family burst into my home, beating me to
 
 ---
 

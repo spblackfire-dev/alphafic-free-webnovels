@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "I needed Rodney the most after a car accident left me miscarrying, but instead, he ditched me at the hospital, saying there was some "emergency" at work. That night, I got a photo, Rodney kissing someone. I recognized them immediately: him and Macey Brown, his stepsister. I didn't ask questions. I just deleted the photo."
+> "I needed Rodney the most after a car accident left me miscarrying, but instead, he ditched me at the hospital, saying there was some "emergency" at work. That night, I got a photo, Rodney kissing someone. I recognized them immediately: him and Macey"
 
 ---
 
 ## 📝 Story Synopsis
-I needed Rodney the most after a car accident left me miscarrying, but instead, he ditched me at the hospital, saying there was some "emergency" at work. That night, I got a photo, Rodney kissing someone. I recognized them immediately: him and Macey Brown, his stepsister. I didn't ask questions. I just deleted the photo.
+I needed Rodney the most after a car accident left me miscarrying, but instead, he ditched me at the hospital, saying there was some "emergency" at work. That night, I got a photo, Rodney kissing someone. I recognized them immediately: him and Macey
 
 ---
 

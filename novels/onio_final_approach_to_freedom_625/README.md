@@ -26,9 +26,7 @@
 ## 📝 Story Synopsis
 When Captain Evelyn Montgomery discovers her CEO husband’s lingering attachment to his college sweetheart, she trades diamond necklaces for divorce papers and a one-way ticket to international skies.
 
-But Alexander Hartley’s belated realization of love crashes into a storm of corporate intrigue, an ex-lover’s hidden secrets, and a charismatic co-pilot who challenges Evelyn to reclaim both her cockpit and her heart.
-
-As their turbulent past collides with high-altitude challenges, Evelyn must navigate betrayal and a complicated attraction to her enigmatic first officer—all while proving that a woman who commands the skies won’t settle for being anyone’s second choice.
+But Alexander Hartley’s belated realization of lo
 
 ---
 

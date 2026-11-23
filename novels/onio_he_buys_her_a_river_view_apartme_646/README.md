@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "The day I found my husband's real paycheck, I realized I'd been living a lie for five years. "$4,197," I whispered, staring at the crumpled slip, my hands trembling in damp rubber gloves. I scrolled through Elaine's Instagram, her wrist adorned with my wedding gift to him, a watch I'd worked overtime to buy. "Who got the most thoughtful Valentine's Day gift?" her caption mocked, a river-view apartment glowing behind her."
+> "The day I found my husband's real paycheck, I realized I'd been living a lie for five years. "$4,197," I whispered, staring at the crumpled slip, my hands trembling in damp rubber gloves. I scrolled through Elaine's Instagram, her wrist adorned with"
 
 ---
 
 ## 📝 Story Synopsis
-The day I found my husband's real paycheck, I realized I'd been living a lie for five years. "$4,197," I whispered, staring at the crumpled slip, my hands trembling in damp rubber gloves. I scrolled through Elaine's Instagram, her wrist adorned with my wedding gift to him, a watch I'd worked overtime to buy. "Who got the most thoughtful Valentine's Day gift?" her caption mocked, a river-view apartment glowing behind her.
+The day I found my husband's real paycheck, I realized I'd been living a lie for five years. "$4,197," I whispered, staring at the crumpled slip, my hands trembling in damp rubber gloves. I scrolled through Elaine's Instagram, her wrist adorned with
 
 ---
 

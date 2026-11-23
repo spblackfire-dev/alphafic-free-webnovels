@@ -25,8 +25,7 @@
 
 ## 📝 Story Synopsis
 "She's bleeding out from postpartum hemorrhage, where the hell is her husband? Isn't he supposed to be here?"
-I opened my mouth to explain, to say Liam was a doctor and there had been an emergency at the hospital, but then Amber Thompson, his so-called "girl-bro", sent me their wedding photos.
-"Thanks for lending Liam to me, sis!"
+I opened my mouth to explain, to say Liam was a doctor and there had been an emergency at the hospital, but then Amber Thompson, his so-call
 
 ---
 

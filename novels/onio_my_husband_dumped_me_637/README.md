@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "Our whole family was planning a vacation trip together, but when my husband’s childhood friend, Mallory, found out, she pleaded to join us. Without a second thought, Henry canceled my plane ticket and gave it to her instead, arranging for me to travel on a hard seat in a 36–hour train ride."
+> "Our whole family was planning a vacation trip together, but when my husband’s childhood friend, Mallory, found out, she pleaded to join us. Without a second thought, Henry canceled my plane ticket and gave it to her instead, arranging for me to trave"
 
 ---
 
 ## 📝 Story Synopsis
-Our whole family was planning a vacation trip together, but when my husband’s childhood friend, Mallory, found out, she pleaded to join us. Without a second thought, Henry canceled my plane ticket and gave it to her instead, arranging for me to travel on a hard seat in a 36–hour train ride.
+Our whole family was planning a vacation trip together, but when my husband’s childhood friend, Mallory, found out, she pleaded to join us. Without a second thought, Henry canceled my plane ticket and gave it to her instead, arranging for me to trave
 
 ---
 

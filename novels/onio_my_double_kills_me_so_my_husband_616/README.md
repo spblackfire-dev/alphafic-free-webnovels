@@ -27,7 +27,7 @@
 Ten years ago, I saved a drowning boy.
 After giving him CPR, he coughed up water, opened his eyes, and looked straight at me.
 "I've decided," he said seriously, "you're the one. When I grow up, I'm going to marry you."
-I laughed it off, thinking he was just a dazed kid saying something silly.
+I laughed it off, thinking he w
 
 ---
 

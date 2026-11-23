@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "After more than ten brutal rounds of IVF, I was finally pregnant. Troy had oligospermia, and we'd spent years chasing this dream. But while I was hunched over the toilet, dry-heaving from morning sickness, he was out celebrating his three-year anniversary, with his secretary."
+> "After more than ten brutal rounds of IVF, I was finally pregnant. Troy had oligospermia, and we'd spent years chasing this dream. But while I was hunched over the toilet, dry-heaving from morning sickness, he was out celebrating his three-year annive"
 
 ---
 
 ## 📝 Story Synopsis
-After more than ten brutal rounds of IVF, I was finally pregnant. Troy had oligospermia, and we'd spent years chasing this dream. But while I was hunched over the toilet, dry-heaving from morning sickness, he was out celebrating his three-year anniversary, with his secretary.
+After more than ten brutal rounds of IVF, I was finally pregnant. Troy had oligospermia, and we'd spent years chasing this dream. But while I was hunched over the toilet, dry-heaving from morning sickness, he was out celebrating his three-year annive
 
 ---
 

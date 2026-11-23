@@ -25,7 +25,7 @@
 
 ## 📝 Story Synopsis
 Nine months into my pregnancy, my husband's first love, Evelyn, moved into our house under some ridiculous excuse. Every time she saw me, she'd clutch her chest, pretending to be heartbroken.
-Alexander, my husband, actually believed I was showing off my baby bump just to upset her.
+Alexander, my husband, actually believed I was showing off
 
 ---
 

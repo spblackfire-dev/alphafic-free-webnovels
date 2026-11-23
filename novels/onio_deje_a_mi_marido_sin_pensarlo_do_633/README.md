@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "Cuando estaba a nueve meses de embarazo, recibí un correo electrónico con un extracto bancario electrónico. Mi esposo, Diego López, había estado transfiriendo 30.000 dólares a la misma mujer todos los meses sin falta. El primer pago data de hace dos años, justo alrededor del tiempo en que perdimos a nuestro primer hijo."
+> "Cuando estaba a nueve meses de embarazo, recibí un correo electrónico con un extracto bancario electrónico. Mi esposo, Diego López, había estado transfiriendo 30.000 dólares a la misma mujer todos los meses sin falta. El primer pago data de hace dos"
 
 ---
 
 ## 📝 Story Synopsis
-Cuando estaba a nueve meses de embarazo, recibí un correo electrónico con un extracto bancario electrónico. Mi esposo, Diego López, había estado transfiriendo 30.000 dólares a la misma mujer todos los meses sin falta. El primer pago data de hace dos años, justo alrededor del tiempo en que perdimos a nuestro primer hijo.
+Cuando estaba a nueve meses de embarazo, recibí un correo electrónico con un extracto bancario electrónico. Mi esposo, Diego López, había estado transfiriendo 30.000 dólares a la misma mujer todos los meses sin falta. El primer pago data de hace dos
 
 ---
 

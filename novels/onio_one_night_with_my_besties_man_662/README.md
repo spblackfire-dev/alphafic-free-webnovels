@@ -28,9 +28,7 @@ On the morning following our third anniversary celebration, I was jolted awake b
 
 "Get up, you filthy adulteress!" My husband, Lucas, tore the thin sheet from the bed.
 
-Blinking away sleep, I was utterly disoriented. This was our room, but my peripheral vision registered a man's form lying beside me.
-
-Ice flooded my veins. I shrieked and scrambled off the mattress, snatching the sheet to cover myself.
+Blinking away sleep, I was utterly disoriented.
 
 ---
 

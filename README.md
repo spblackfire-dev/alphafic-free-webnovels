@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-22-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-11-23-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,20 +13,22 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [Endless Remorse After My Daughter Disappeared](https://www.alphafic.com/reader?book=onio_endless_remorse_after_my_daughter_d_123&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [After 99 Poverty Tests, I Became a Billionaire](https://www.alphafic.com/reader?book=onio_after_99_poverty_tests_i_became_a_b_115&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Celeste
+- **Author**: Elara
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: To repay an obligation, I, a sea-born siren, abandoned the ocean depths. I took the name Evelyn Sterling, becoming the wife of Julian Thorne.
+- **Storyline**: Isabella Sterling studied me with assessing eyes.
 
-He worshipped me. He cherished me utterly. Within six months, I carried his child.
+She pushed a real estate purchase agreement across the polished table.
 
-The night our daughter ...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_endless_remorse_after_my_daughter_d_123&utm_source=github&utm_medium=daily_spotlight)**
+"Ethan Carter, I truly adore this property."
+
+"I've already made the initial deposit. You'll handle the remaining six million m...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_after_99_poverty_tests_i_became_a_b_115&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
-## 📑 Binge-Worthy Library Index (303 Complete Stories)
+## 📑 Binge-Worthy Library Index (312 Complete Stories)
 
 | # | Novel Title | Genre | Free Reading Link | Local Markdown Dossier |
 | :---: | :--- | :--- | :---: | :---: |
@@ -333,6 +335,15 @@ The night our daughter ...
 | 301 | **My Wife Is A Billionaire** | Werewolf & Shifter | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_wife_is_a_billionaire_664&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_wife_is_a_billionaire_664/README.md) |
 | 302 | **At My Husband's Funeral, I Gave His Love My Inheritance** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_at_my_husbands_funeral_i_gave_hi_665&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_at_my_husbands_funeral_i_gave_hi_665/README.md) |
 | 303 | **My Sweet, Tyrant Lycan Mate** | Werewolf & Shifter | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_sweet_tyrant_lycan_mate_666&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_sweet_tyrant_lycan_mate_666/README.md) |
+| 304 | **I Was the Billionaire Ex' Poverty Test** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_i_was_the_billionaire_ex_poverty_667&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_i_was_the_billionaire_ex_poverty_667/README.md) |
+| 305 | **The Hidden Heiress Returns: My Sister's Casino Revenge** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_hidden_heiress_returns_my_si_668&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_hidden_heiress_returns_my_si_668/README.md) |
+| 306 | **Billionaire Mom Strikes Back: Claiming My Daughter's Throne** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_billionaire_mom_strikes_back_cla_669&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_billionaire_mom_strikes_back_cla_669/README.md) |
+| 307 | **My Disabled Billionaire Husband's Secret Agenda** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_disabled_billionaire_husbands_670&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_disabled_billionaire_husbands_670/README.md) |
+| 308 | **The Billionaire's Ex-Wife Strikes Back** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_billionaires_ex_wife_strikes_671&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_billionaires_ex_wife_strikes_671/README.md) |
+| 309 | **Divorcing the CEO Wife Who Loved Me Too Late** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_divorcing_the_ceo_wife_who_loved_672&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_divorcing_the_ceo_wife_who_loved_672/README.md) |
+| 310 | **The Blind Heiress's Hidden Lover** | Mafia & Crime | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_blind_heiresss_hidden_lover_673&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_blind_heiresss_hidden_lover_673/README.md) |
+| 311 | **My Secret Divorce Pact with the Tycoon Husband** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_secret_divorce_pact_with_the__674&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_secret_divorce_pact_with_the__674/README.md) |
+| 312 | **Delete My Billionaire Husband** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_delete_my_billionaire_husband_675&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_delete_my_billionaire_husband_675/README.md) |
 
 ---
 

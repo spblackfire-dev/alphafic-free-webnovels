@@ -26,9 +26,7 @@
 ## 📝 Story Synopsis
 At my husband's funeral, the chapel was filled with faces—our circle of friends, extended family, his colleagues from the firm, and various business associates.
 
-When Liam Carter’s former flame, Evelyn Sterling, glided in with a visible pregnancy and his last testament, the room’s atmosphere shifted. The array of expressions that crossed the attendees’ faces was truly a sight to behold—utterly priceless.
-
-Numerous eyes darted toward me, anticipating my reaction. It was clear: everyone had come prepared to watch the drama unfold.
+When Liam Carter’s former flame, Evelyn Sterling, glided in with a visible pregnancy and
 
 ---
 

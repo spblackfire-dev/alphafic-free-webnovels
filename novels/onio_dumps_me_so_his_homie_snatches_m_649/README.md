@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "My boyfriend kissed the girl next door right in front of me at a party. "Two pieces of trash, perfect match!" I dumped Kevin right on the spot. But his friends laughed, betting I would crawl back. I did, only to kiss Kevin's best friend, Henry, slow and deliberate, watching fury darken Kevin's face."
+> "My boyfriend kissed the girl next door right in front of me at a party. "Two pieces of trash, perfect match!" I dumped Kevin right on the spot. But his friends laughed, betting I would crawl back. I did, only to kiss Kevin's best friend, Henry, slow"
 
 ---
 
 ## 📝 Story Synopsis
-My boyfriend kissed the girl next door right in front of me at a party. "Two pieces of trash, perfect match!" I dumped Kevin right on the spot. But his friends laughed, betting I would crawl back. I did, only to kiss Kevin's best friend, Henry, slow and deliberate, watching fury darken Kevin's face.
+My boyfriend kissed the girl next door right in front of me at a party. "Two pieces of trash, perfect match!" I dumped Kevin right on the spot. But his friends laughed, betting I would crawl back. I did, only to kiss Kevin's best friend, Henry, slow
 
 ---
 

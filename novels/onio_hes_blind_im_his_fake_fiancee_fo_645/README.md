@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "The man I'd been in love with went blind, and suddenly, I was pretending to be his fiancée, looking after him for an entire year. But just when I started to get comfortable in this new role, his real fiancée came back and kicked me out of the villa. Heartbroken, I left the country to start over on my own, thinking that was the end of it. What I didn't know? He'd been desperately searching for me ever since."
+> "The man I'd been in love with went blind, and suddenly, I was pretending to be his fiancée, looking after him for an entire year. But just when I started to get comfortable in this new role, his real fiancée came back and kicked me out of the villa."
 
 ---
 
 ## 📝 Story Synopsis
-The man I'd been in love with went blind, and suddenly, I was pretending to be his fiancée, looking after him for an entire year. But just when I started to get comfortable in this new role, his real fiancée came back and kicked me out of the villa. Heartbroken, I left the country to start over on my own, thinking that was the end of it. What I didn't know? He'd been desperately searching for me ever since.
+The man I'd been in love with went blind, and suddenly, I was pretending to be his fiancée, looking after him for an entire year. But just when I started to get comfortable in this new role, his real fiancée came back and kicked me out of the villa.
 
 ---
 

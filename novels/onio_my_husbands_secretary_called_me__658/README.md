@@ -26,7 +26,7 @@
 ## 📝 Story Synopsis
 It was our third year of marriage when I finally found out I was pregnant.
 I could barely contain my excitement. I spent hours preparing a homemade meal, eager to surprise my husband at his office with the best news of our lives.
-But the moment I stepped inside, his secretary, who clearly didn’t recognize me, mistook me for a home-wrecker.
+But the moment I ste
 
 ---
 

@@ -27,9 +27,7 @@
 I’ve been married to my boss, Antonio Kaufman, for six long years.
 But Antonio has always kept our marriage a secret, forbidding me from telling anyone the truth.
 He won’t even let our child call him "father."
-When he forgot our child’s birthday because he was busy with his side chick, it was the final straw.
-I couldn’t endure this toxic marriage any longer.
-So, I made up my mind—to walk away from it all and reclaim my life.
+When he forgot our child’s birthday beca
 
 ---
 

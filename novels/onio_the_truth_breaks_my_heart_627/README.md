@@ -25,7 +25,7 @@
 
 ## 📝 Story Synopsis
 My husband has never truly let go of his first love.
-I thought that after years of marriage and raising a beautiful daughter together, I could finally warm his heart. But the moment Cindy Smith came back into the picture, my marriage became a cruel joke. Worse yet, my daughter, my sweet little girl, became nothing more than a cold, lifeless body.
+I thought that after years of marriage and raising a beautiful daughter together, I could finally warm his heart. But the moment Cindy Smith came back into the picture, my marriage became a cruel j
 
 ---
 

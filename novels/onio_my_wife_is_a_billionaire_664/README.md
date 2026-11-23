@@ -27,9 +27,7 @@
 Antonio Kaufman was cheating on Sophia, the mother of my daughter’s classmate.
 I caught them together at a kindergarten activity day, their betrayal clear as day.
 When I confronted Antonio, he was furious and demanded I keep their affair a secret.
-I might have stayed silent—until I saw Sophia’s son bullying my daughter.
-That was it. I couldn’t take it anymore.
-If Antonio thought I’d stand by and watch this play out, he was wrong. I decided to destroy everything they were trying to protect.
+I
 
 ---
 

@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "The moment I told my husband I was pregnant, he accused me of cheating. "Whose baby is this?" he sneered, his voice dripping with venom. I begged him to believe me, but his foot ruthlessly slammed into my stomach, and the room spun as he roared, "You cheating Liar!"
+> "The moment I told my husband I was pregnant, he accused me of cheating. "Whose baby is this?" he sneered, his voice dripping with venom. I begged him to believe me, but his foot ruthlessly slammed into my stomach, and the room spun as he roared, "You"
 
 ---
 
 ## 📝 Story Synopsis
-The moment I told my husband I was pregnant, he accused me of cheating. "Whose baby is this?" he sneered, his voice dripping with venom. I begged him to believe me, but his foot ruthlessly slammed into my stomach, and the room spun as he roared, "You cheating Liar!"
+The moment I told my husband I was pregnant, he accused me of cheating. "Whose baby is this?" he sneered, his voice dripping with venom. I begged him to believe me, but his foot ruthlessly slammed into my stomach, and the room spun as he roared, "You
 
 ---
 

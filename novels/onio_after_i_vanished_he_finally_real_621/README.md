@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "While I was enduring the unwelcome advances of a client, Linus Evans was off to the side, happily toasting with his assistant, a bright smile directed only at her. I drank glass after glass, trying to keep my composure, each sip feeling like I was drowning. Linus didn't even spare me a glance. He was too busy picking cilantro out of his assistant's bowl, gently coaxing her to eat, as if she were the only person in the room."
+> "While I was enduring the unwelcome advances of a client, Linus Evans was off to the side, happily toasting with his assistant, a bright smile directed only at her. I drank glass after glass, trying to keep my composure, each sip feeling like I was dr"
 
 ---
 
 ## 📝 Story Synopsis
-While I was enduring the unwelcome advances of a client, Linus Evans was off to the side, happily toasting with his assistant, a bright smile directed only at her. I drank glass after glass, trying to keep my composure, each sip feeling like I was drowning. Linus didn't even spare me a glance. He was too busy picking cilantro out of his assistant's bowl, gently coaxing her to eat, as if she were the only person in the room.
+While I was enduring the unwelcome advances of a client, Linus Evans was off to the side, happily toasting with his assistant, a bright smile directed only at her. I drank glass after glass, trying to keep my composure, each sip feeling like I was dr
 
 ---
 

@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "As I died from cancer, my husband was wrapped up in Zoe's gymnastics. "Just let her die already! Saves me the trouble of a freakin' divorce," he snapped before hanging up on my doctor. I woke up, surprise, as a ghost, right beside them, watching them continue the "gymnastics."
+> "As I died from cancer, my husband was wrapped up in Zoe's gymnastics. "Just let her die already! Saves me the trouble of a freakin' divorce," he snapped before hanging up on my doctor. I woke up, surprise, as a ghost, right beside them, watching them"
 
 ---
 
 ## 📝 Story Synopsis
-As I died from cancer, my husband was wrapped up in Zoe's gymnastics. "Just let her die already! Saves me the trouble of a freakin' divorce," he snapped before hanging up on my doctor. I woke up, surprise, as a ghost, right beside them, watching them continue the "gymnastics."
+As I died from cancer, my husband was wrapped up in Zoe's gymnastics. "Just let her die already! Saves me the trouble of a freakin' divorce," he snapped before hanging up on my doctor. I woke up, surprise, as a ghost, right beside them, watching them
 
 ---
 

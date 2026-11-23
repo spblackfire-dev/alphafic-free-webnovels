@@ -19,12 +19,12 @@
 ---
 
 ## 📖 Hook & Famous Quote
-> "The night before our wedding, my legs, paralyzed from the accident I'd suffered saving Jack Thompson, finally healed. I was flooded with relief and excitement. I couldn't wait to run to him and share the good news. But when I found him, I walked straight into a nightmare."
+> "The night before our wedding, my legs, paralyzed from the accident I'd suffered saving Jack Thompson, finally healed. I was flooded with relief and excitement. I couldn't wait to run to him and share the good news. But when I found him, I walked stra"
 
 ---
 
 ## 📝 Story Synopsis
-The night before our wedding, my legs, paralyzed from the accident I'd suffered saving Jack Thompson, finally healed. I was flooded with relief and excitement. I couldn't wait to run to him and share the good news. But when I found him, I walked straight into a nightmare.
+The night before our wedding, my legs, paralyzed from the accident I'd suffered saving Jack Thompson, finally healed. I was flooded with relief and excitement. I couldn't wait to run to him and share the good news. But when I found him, I walked stra
 
 ---
 
