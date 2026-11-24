@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-23-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-11-24-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,18 +13,18 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [After 99 Poverty Tests, I Became a Billionaire](https://www.alphafic.com/reader?book=onio_after_99_poverty_tests_i_became_a_b_115&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [After I Became CEO, My Heiress Ex Proposed](https://www.alphafic.com/reader?book=onio_after_i_became_ceo_my_heiress_ex_pr_116&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Elara
+- **Author**: Maren
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: Isabella Sterling studied me with assessing eyes.
+- **Storyline**: On the day of the university's centennial gala, I stood by the side entrance of the grand hall, straightening my tie, my fingertips trembling faintly.
 
-She pushed a real estate purchase agreement across the polished table.
+Seven years. I never imagined I'd return to my alma mater as a distinguished guest.
 
-"Ethan Carter, I truly adore this property."
+"Lucas?"
 
-"I've already made the initial deposit. You'll handle the remaining six million m...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_after_99_poverty_tests_i_became_a_b_115&utm_source=github&utm_medium=daily_spotlight)**
+The...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_after_i_became_ceo_my_heiress_ex_pr_116&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
