@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-24-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-11-25-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,18 +13,20 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [After I Became CEO, My Heiress Ex Proposed](https://www.alphafic.com/reader?book=onio_after_i_became_ceo_my_heiress_ex_pr_116&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [After Reincarnation, I Released Him for His Original Love](https://www.alphafic.com/reader?book=onio_after_reincarnation_i_released_him__117&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Maren
+- **Author**: Faye
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: On the day of the university's centennial gala, I stood by the side entrance of the grand hall, straightening my tie, my fingertips trembling faintly.
+- **Storyline**: In my past life, Ethan Blackwood's first love died because of me.
 
-Seven years. I never imagined I'd return to my alma mater as a distinguished guest.
+It destroyed him utterly.
 
-"Lucas?"
+So he married me—not out of affection, but for vengeance.
 
-The...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_after_i_became_ceo_my_heiress_ex_pr_116&utm_source=github&utm_medium=daily_spotlight)**
+He stripped me of everything. My business. My family. My dreams.
+
+He dismantled me piece by piece...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_after_reincarnation_i_released_him__117&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
