@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-25-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-11-26-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,20 +13,18 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [After Reincarnation, I Released Him for His Original Love](https://www.alphafic.com/reader?book=onio_after_reincarnation_i_released_him__117&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [Betrayed by Family, I Faked My Death and Left](https://www.alphafic.com/reader?book=onio_betrayed_by_family_i_faked_my_death_118&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Faye
+- **Author**: Wren
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: In my past life, Ethan Blackwood's first love died because of me.
+- **Storyline**: I stood at the airport exit, letting the icy wind bite at the nape of my neck.
 
-It destroyed him utterly.
+Five years.
 
-So he married me—not out of affection, but for vengeance.
+This city had transformed into something I barely recognized, only the ghosts of my memories lingered in the same old corners.
 
-He stripped me of everything. My business. My family. My dreams.
-
-He dismantled me piece by piece...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_after_reincarnation_i_released_him__117&utm_source=github&utm_medium=daily_spotlight)**
+My phone buzzed in my coat po...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_betrayed_by_family_i_faked_my_death_118&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
