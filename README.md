@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-29-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-11-30-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,18 +13,20 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [Diary of a Spirit: My Family's Remorse](https://www.alphafic.com/reader?book=onio_diary_of_a_spirit_my_familys_remors_121&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [Disappeared Post-Divorce](https://www.alphafic.com/reader?book=onio_disappeared_post_divorce_122&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Mae
+- **Author**: Lila
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: The summer I turned four, my sister and I were playing by the creek.
+- **Storyline**: I stepped into the attorney’s office, my divorce documents held tight in my grasp.
 
-My sister lost her footing and tumbled into the water.
+Four years.
 
-I stretched out my hand to pull her back, but I slipped and fell in too.
+Four years as Evelyn Reed, wife of Sebastian Reed, scion of the most influential crime dynasty in Chicago.
 
-The current was fierce, and the water filled my mo...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_diary_of_a_spirit_my_familys_remors_121&utm_source=github&utm_medium=daily_spotlight)**
+Today, it was over.
+
+The attorney didn’t both...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_disappeared_post_divorce_122&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
