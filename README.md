@@ -4,33 +4,25 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
 [![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-11-30-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-12-01-blue.svg)](https://www.alphafic.com)
 
-Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of over 250+ top-trending English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
+Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of 360 English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
 All featured books allow readers to read the **first 5 chapters 100% free** directly in your mobile or desktop web browser—**with zero app installation and zero login barriers**.
 
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [Disappeared Post-Divorce](https://www.alphafic.com/reader?book=onio_disappeared_post_divorce_122&utm_source=github&utm_medium=daily_spotlight)
-- **Genre & Tropes**: Rebirth & Revenge • Second Chance Romance • Urban Drama
-- **Author**: Lila
+### 📖 [The Last Wish in My Urn](https://www.alphafic.com/reader?book=onio_the_last_wish_in_my_urn_699&utm_source=github&utm_medium=daily_spotlight)
+- **Genre & Tropes**: Romance & Drama • High Tension Drama • Emotional Conflict
+- **Author**: Sylvie·June
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: I stepped into the attorney’s office, my divorce documents held tight in my grasp.
-
-Four years.
-
-Four years as Evelyn Reed, wife of Sebastian Reed, scion of the most influential crime dynasty in Chicago.
-
-Today, it was over.
-
-The attorney didn’t both...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_disappeared_post_divorce_122&utm_source=github&utm_medium=daily_spotlight)**
+- **Storyline**: I crawled on the floor and barked like a dog in front of my uncle. All for the last payment on my own urn. He thought I was humiliating him. He never knew I was dying... until he read the letter I left behind....
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_last_wish_in_my_urn_699&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
-## 📑 Binge-Worthy Library Index (312 Complete Stories)
+## 📑 Binge-Worthy Library Index (360 Complete Stories)
 
 | # | Novel Title | Genre | Free Reading Link | Local Markdown Dossier |
 | :---: | :--- | :--- | :---: | :---: |
@@ -346,6 +338,54 @@ The attorney didn’t both...
 | 310 | **The Blind Heiress's Hidden Lover** | Mafia & Crime | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_blind_heiresss_hidden_lover_673&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_blind_heiresss_hidden_lover_673/README.md) |
 | 311 | **My Secret Divorce Pact with the Tycoon Husband** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_secret_divorce_pact_with_the__674&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_secret_divorce_pact_with_the__674/README.md) |
 | 312 | **Delete My Billionaire Husband** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_delete_my_billionaire_husband_675&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_delete_my_billionaire_husband_675/README.md) |
+| 313 | **What He Took From My Mother** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_what_he_took_from_my_mother_676&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_what_he_took_from_my_mother_676/README.md) |
+| 314 | **The Interview That Destroyed Them** | Mafia & Crime | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_interview_that_destroyed_the_677&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_interview_that_destroyed_the_677/README.md) |
+| 315 | **The 99th Betrayal** | Mafia & Crime | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_99th_betrayal_678&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_99th_betrayal_678/README.md) |
+| 316 | **My Mother Chose Him Over My Life** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_mother_chose_him_over_my_life_679&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_mother_chose_him_over_my_life_679/README.md) |
+| 317 | **The Family Who Erased Me** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_family_who_erased_me_680&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_family_who_erased_me_680/README.md) |
+| 318 | **Pregnant and Betrayed:I Was the Other Woman All Along** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_pregnant_and_betrayedi_was_the_o_681&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_pregnant_and_betrayedi_was_the_o_681/README.md) |
+| 319 | **The Gift He Gave His Ex** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_gift_he_gave_his_ex_682&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_gift_he_gave_his_ex_682/README.md) |
+| 320 | **Six Years of Torment, a Lifetime of Regret** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_six_years_of_torment_a_lifetime__683&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_six_years_of_torment_a_lifetime__683/README.md) |
+| 321 | **The Girl I Fostered Stole My Husband** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_girl_i_fostered_stole_my_hus_684&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_girl_i_fostered_stole_my_hus_684/README.md) |
+| 322 | **The Billionaire's Deadly Wedding Ring** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_billionaires_deadly_wedding__685&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_billionaires_deadly_wedding__685/README.md) |
+| 323 | **My Mother Wishes Me Dead** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_mother_wishes_me_dead_686&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_mother_wishes_me_dead_686/README.md) |
+| 324 | **My Fiancé Left Me With The Kidnappers** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_fiancé_left_me_with_the_kidna_687&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_fiancé_left_me_with_the_kidna_687/README.md) |
+| 325 | **The Son They Wouldn't Believe** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_son_they_wouldnt_believe_688&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_son_they_wouldnt_believe_688/README.md) |
+| 326 | **The Grave I Guarded for Six Years** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_grave_i_guarded_for_six_year_689&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_grave_i_guarded_for_six_year_689/README.md) |
+| 327 | **The Neglected Tenth Bride** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_neglected_tenth_bride_690&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_neglected_tenth_bride_690/README.md) |
+| 328 | **The Last Time I Let You Go** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_last_time_i_let_you_go_691&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_last_time_i_let_you_go_691/README.md) |
+| 329 | **The Divorce That Set Me Free** | Mafia & Crime | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_divorce_that_set_me_free_692&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_divorce_that_set_me_free_692/README.md) |
+| 330 | **The Proposal That Came Too Late** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_proposal_that_came_too_late_693&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_proposal_that_came_too_late_693/README.md) |
+| 331 | **My Sister Stole My Man, So I Stole Her Future** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_sister_stole_my_man_so_i_stol_694&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_sister_stole_my_man_so_i_stol_694/README.md) |
+| 332 | **The Wife Who Faked Her Death** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_wife_who_faked_her_death_695&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_wife_who_faked_her_death_695/README.md) |
+| 333 | **The Night I Stopped Loving You** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_night_i_stopped_loving_you_696&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_night_i_stopped_loving_you_696/README.md) |
+| 334 | **Reborn to Marry the Right One** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_reborn_to_marry_the_right_one_697&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_reborn_to_marry_the_right_one_697/README.md) |
+| 335 | **Reborn to Divorce My Ice-Cold Husband** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_reborn_to_divorce_my_ice_cold_hu_698&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_reborn_to_divorce_my_ice_cold_hu_698/README.md) |
+| 336 | **The Last Wish in My Urn** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_last_wish_in_my_urn_699&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_last_wish_in_my_urn_699/README.md) |
+| 337 | **The Girl He Left Behind** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_girl_he_left_behind_700&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_girl_he_left_behind_700/README.md) |
+| 338 | **The Wedding She Never Saw** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_wedding_she_never_saw_701&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_wedding_she_never_saw_701/README.md) |
+| 339 | **She Slapped the Wrong Woman** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_she_slapped_the_wrong_woman_702&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_she_slapped_the_wrong_woman_702/README.md) |
+| 340 | **The Runaway Heiress** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_runaway_heiress_703&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_runaway_heiress_703/README.md) |
+| 341 | **The Tutor Who Dumped the Billionaire** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_tutor_who_dumped_the_billion_704&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_tutor_who_dumped_the_billion_704/README.md) |
+| 342 | **The Replacement Daughter** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_replacement_daughter_705&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_replacement_daughter_705/README.md) |
+| 343 | **Seven Days to Love Me** | Billionaire & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_seven_days_to_love_me_706&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_seven_days_to_love_me_706/README.md) |
+| 344 | **The Sterlings' Forgotten Daughter** | Mafia & Crime | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_sterlings_forgotten_daughter_707&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_sterlings_forgotten_daughter_707/README.md) |
+| 345 | **The Divorce He Signed Himself** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_divorce_he_signed_himself_708&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_divorce_he_signed_himself_708/README.md) |
+| 346 | **Seven Years as Her Second Choice** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_seven_years_as_her_second_choice_709&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_seven_years_as_her_second_choice_709/README.md) |
+| 347 | **The Diamond He Gave Her** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_diamond_he_gave_her_710&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_diamond_he_gave_her_710/README.md) |
+| 348 | **My Wife Posted a Photo With Another Man on Our Anniversary** | Mafia & Crime | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_wife_posted_a_photo_with_anot_711&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_wife_posted_a_photo_with_anot_711/README.md) |
+| 349 | **Three Months to Say Goodbye** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_three_months_to_say_goodbye_712&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_three_months_to_say_goodbye_712/README.md) |
+| 350 | **The Other Woman in His Phone** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_other_woman_in_his_phone_713&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_other_woman_in_his_phone_713/README.md) |
+| 351 | **The Heart He Gave Away** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_heart_he_gave_away_714&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_heart_he_gave_away_714/README.md) |
+| 352 | **Revenge of the Auctioned Heiress** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_revenge_of_the_auctioned_heiress_715&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_revenge_of_the_auctioned_heiress_715/README.md) |
+| 353 | **Playing with the Heirs** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_playing_with_the_heirs_716&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_playing_with_the_heirs_716/README.md) |
+| 354 | **My 5-Year-Old Commanded Me to Divorce** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_my_5_year_old_commanded_me_to_di_717&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_my_5_year_old_commanded_me_to_di_717/README.md) |
+| 355 | **The Winter You Let Me Go** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_winter_you_let_me_go_718&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_winter_you_let_me_go_718/README.md) |
+| 356 | **Too Late to Want Me Back** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_too_late_to_want_me_back_719&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_too_late_to_want_me_back_719/README.md) |
+| 357 | **Until My Last Breath** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_until_my_last_breath_720&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_until_my_last_breath_720/README.md) |
+| 358 | **The Bride Who Married Herself** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_the_bride_who_married_herself_721&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_the_bride_who_married_herself_721/README.md) |
+| 359 | **After Hypnosis, My Family Regretted How They Broke Me** | Romance & Drama | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_after_hypnosis_my_family_regrett_722&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_after_hypnosis_my_family_regrett_722/README.md) |
+| 360 | **Awakened Unclothed Beside an Unknown Person** | Secret Baby & Romance | [📖 Read Free Ch 1-5 ↗](https://www.alphafic.com/reader?book=onio_awakened_unclothed_beside_an_unk_723&utm_source=github&utm_medium=readme_table) | [📄 Details](novels/onio_awakened_unclothed_beside_an_unk_723/README.md) |
 
 ---
 
