@@ -2,23 +2,23 @@
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
-[![Total Novels](https://img.shields.io/badge/Library-250%2B_Novels-gold.svg)](https://www.alphafic.com)
-[![Free Access](https://img.shields.io/badge/Free_Chapters-Ch_1--5_Free-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-12-01-blue.svg)](https://www.alphafic.com)
+[![Total Novels](https://img.shields.io/badge/Library-360_Novels-gold.svg)](https://www.alphafic.com)
+[![Preview Access](https://img.shields.io/badge/Opening_Chapters-Free_Preview-brightgreen.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-12-02-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of 360 English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
-All featured books allow readers to read the **first 5 chapters 100% free** directly in your mobile or desktop web browser—**with zero app installation and zero login barriers**.
+Each listing links to the official browser reader and states the current preview availability from the catalog metadata.
 
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [The Last Wish in My Urn](https://www.alphafic.com/reader?book=onio_the_last_wish_in_my_urn_699&utm_source=github&utm_medium=daily_spotlight)
-- **Genre & Tropes**: Romance & Drama • High Tension Drama • Emotional Conflict
-- **Author**: Sylvie·June
+### 📖 [The Girl He Left Behind](https://www.alphafic.com/reader?book=onio_the_girl_he_left_behind_700&utm_source=github&utm_medium=daily_spotlight)
+- **Genre & Tropes**: Billionaire Heir • Secret Identity • High-Society Revenge
+- **Author**: Raine
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: I crawled on the floor and barked like a dog in front of my uncle. All for the last payment on my own urn. He thought I was humiliating him. He never knew I was dying... until he read the letter I left behind....
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_last_wish_in_my_urn_699&utm_source=github&utm_medium=daily_spotlight)**
+- **Storyline**: He gave my brooch to his secretary. My family sold me to a ruthless stranger. But this contract marriage isn’t my end—it’s my weapon. I’ll destroy them all. I just didn’t expect my fake husband to be the boy I’ve been searching for my whole life....
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_girl_he_left_behind_700&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
@@ -399,4 +399,4 @@ All featured books allow readers to read the **first 5 chapters 100% free** dire
 
 ---
 
-*Disclaimer: All novel excerpts in this repository are published for promotional reading preview under promotional syndication agreements. To read complete full stories, please visit [AlphaFic.com](https://www.alphafic.com).*
+*Catalog metadata and preview text are synchronized from AlphaFic's owned website repository. Availability and access terms are shown on [AlphaFic.com](https://www.alphafic.com).*

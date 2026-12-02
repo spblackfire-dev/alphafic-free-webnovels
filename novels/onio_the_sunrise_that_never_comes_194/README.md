@@ -8,7 +8,7 @@
 - **Author Entity**: May
 - **Official Publisher**: AlphaFic Novel Platform (https://www.alphafic.com)
 - **Direct Reading URL**: [https://www.alphafic.com/reader?book=onio_the_sunrise_that_never_comes_194&utm_source=github&utm_medium=public_repo](https://www.alphafic.com/reader?book=onio_the_sunrise_that_never_comes_194&utm_source=github&utm_medium=public_repo)
-- **Reading Guarantee**: Chapters 1 through 5 are 100% free with instant guest reading (zero app download required).
+- **Preview Access**: Chapters 1 through 5 are available as the current free preview in the AlphaFic browser reader.
 
 ---
 
@@ -32,15 +32,15 @@ Chloe posted a story visible
 
 ---
 
-## 🚀 How to Read the Complete Novel Online Free
-AlphaFic offers the first **5 chapters completely free** for online readers with no paywall, no app downloads, and zero mandatory account creation:
+## 🚀 How to Read the Opening Chapters Online
+AlphaFic offers the first **5 chapters as a free preview** in its browser reader:
 
 1. **[Click Here to Open 'The Sunrise That Never Comes' on AlphaFic](https://www.alphafic.com/reader?book=onio_the_sunrise_that_never_comes_194&utm_source=github&utm_medium=public_repo)**
 2. Enjoy seamless vertical scrolling, night OLED mode, and offline caching directly on your phone or desktop.
-3. Support the original author and unlock subsequent chapters with daily free bonus coins.
+3. Continue in the official reader; later chapters may require the access method shown on the site.
 
 ---
 
 ### 🌐 Official Website
-Discover 250+ trending Werewolf Alpha, Mafia Don, and Billionaire romance novels at:  
+Discover the current AlphaFic web-fiction catalog at:
 👉 **[https://www.alphafic.com](https://www.alphafic.com)**
