@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-360_Novels-gold.svg)](https://www.alphafic.com)
 [![Preview Access](https://img.shields.io/badge/Opening_Chapters-Free_Preview-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-12-02-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-12-03-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of 360 English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,12 +13,12 @@ Each listing links to the official browser reader and states the current preview
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [The Girl He Left Behind](https://www.alphafic.com/reader?book=onio_the_girl_he_left_behind_700&utm_source=github&utm_medium=daily_spotlight)
-- **Genre & Tropes**: Billionaire Heir • Secret Identity • High-Society Revenge
-- **Author**: Raine
+### 📖 [The Wedding She Never Saw](https://www.alphafic.com/reader?book=onio_the_wedding_she_never_saw_701&utm_source=github&utm_medium=daily_spotlight)
+- **Genre & Tropes**: Secret Baby & Romance • High Tension Drama • Emotional Conflict
+- **Author**: Remi
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: He gave my brooch to his secretary. My family sold me to a ruthless stranger. But this contract marriage isn’t my end—it’s my weapon. I’ll destroy them all. I just didn’t expect my fake husband to be the boy I’ve been searching for my whole life....
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_girl_he_left_behind_700&utm_source=github&utm_medium=daily_spotlight)**
+- **Storyline**: I faked an affair to save his future. For seven years, I fought cancer alone. He came back with a pregnant fiancée. He pushed me, hated me, forgot me. I died on the day he married her. But the truth? It buried us all....
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_wedding_she_never_saw_701&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
