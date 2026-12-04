@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-360_Novels-gold.svg)](https://www.alphafic.com)
 [![Preview Access](https://img.shields.io/badge/Opening_Chapters-Free_Preview-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-12-03-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-12-04-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of 360 English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,12 +13,12 @@ Each listing links to the official browser reader and states the current preview
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [The Wedding She Never Saw](https://www.alphafic.com/reader?book=onio_the_wedding_she_never_saw_701&utm_source=github&utm_medium=daily_spotlight)
+### 📖 [She Slapped the Wrong Woman](https://www.alphafic.com/reader?book=onio_she_slapped_the_wrong_woman_702&utm_source=github&utm_medium=daily_spotlight)
 - **Genre & Tropes**: Secret Baby & Romance • High Tension Drama • Emotional Conflict
-- **Author**: Remi
+- **Author**: Wyn
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: I faked an affair to save his future. For seven years, I fought cancer alone. He came back with a pregnant fiancée. He pushed me, hated me, forgot me. I died on the day he married her. But the truth? It buried us all....
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_wedding_she_never_saw_701&utm_source=github&utm_medium=daily_spotlight)**
+- **Storyline**: My driver’s girlfriend called me a freeloader, slapped me, and smashed my mother’s jade pendant. She thought I was poor. Then I called my lawyers. Twenty million in damages. They all went to prison. Never mistake kindness for weakness....
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_she_slapped_the_wrong_woman_702&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
