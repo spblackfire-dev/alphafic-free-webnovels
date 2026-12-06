@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-360_Novels-gold.svg)](https://www.alphafic.com)
 [![Preview Access](https://img.shields.io/badge/Opening_Chapters-Free_Preview-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-12-05-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-12-06-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of 360 English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,12 +13,12 @@ Each listing links to the official browser reader and states the current preview
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [The Runaway Heiress](https://www.alphafic.com/reader?book=onio_the_runaway_heiress_703&utm_source=github&utm_medium=daily_spotlight)
-- **Genre & Tropes**: Secret Baby & Romance • High Tension Drama • Emotional Conflict
-- **Author**: Raven Kade
+### 📖 [The Tutor Who Dumped the Billionaire](https://www.alphafic.com/reader?book=onio_the_tutor_who_dumped_the_billion_704&utm_source=github&utm_medium=daily_spotlight)
+- **Genre & Tropes**: Billionaire Heir • Secret Identity • High-Society Revenge
+- **Author**: Morticia
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: I traded my diamond crown for a dagger of my own choosing. To escape a gilded cage and my ice-cold fiancé, Liam, I left another woman at the altar and ran. Now he’s hunting me across continents, but I’ve found something more dangerous than his obsess...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_runaway_heiress_703&utm_source=github&utm_medium=daily_spotlight)**
+- **Storyline**: He thought I was obsessed with him. I was just saving for my Ph.D. His first love came back? Perfect timing—I dumped him, got into Oxford, and now he’s the one begging for my attention. Best breakup ever. Wait till you see what I do next....
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_tutor_who_dumped_the_billion_704&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
