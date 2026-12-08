@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-360_Novels-gold.svg)](https://www.alphafic.com)
 [![Preview Access](https://img.shields.io/badge/Opening_Chapters-Free_Preview-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-12-07-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-12-08-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of 360 English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,12 +13,16 @@ Each listing links to the official browser reader and states the current preview
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [The Replacement Daughter](https://www.alphafic.com/reader?book=onio_the_replacement_daughter_705&utm_source=github&utm_medium=daily_spotlight)
-- **Genre & Tropes**: Secret Baby & Romance • High Tension Drama • Emotional Conflict
-- **Author**: Freya
+### 📖 [Seven Days to Love Me](https://www.alphafic.com/reader?book=onio_seven_days_to_love_me_706&utm_source=github&utm_medium=daily_spotlight)
+- **Genre & Tropes**: Billionaire Heir • Secret Identity • High-Society Revenge
+- **Author**: Lira
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: I was born to replace my missing sister. When she returned, my parents gave her my boyfriend—and wanted me to carry her baby. Then they learned the truth: she was never the victim. I was. Now I have a new name, a new life, and they have only regret....
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_replacement_daughter_705&utm_source=github&utm_medium=daily_spotlight)**
+- **Storyline**: My broke boyfriend became a billionaire—and married me for revenge.
+He brings women home every night. I bleed from brain cancer.
+He says I left him for money. Truth is, I left so he could succeed.
+Now I have seven days left.
+He’ll learn the truth. On...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_seven_days_to_love_me_706&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
