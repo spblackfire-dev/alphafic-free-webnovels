@@ -4,7 +4,7 @@
 [![Online Reader](https://img.shields.io/badge/Reader-AlphaFic.com-crimson.svg)](https://www.alphafic.com)
 [![Total Novels](https://img.shields.io/badge/Library-360_Novels-gold.svg)](https://www.alphafic.com)
 [![Preview Access](https://img.shields.io/badge/Opening_Chapters-Free_Preview-brightgreen.svg)](https://www.alphafic.com)
-[![Daily Update](https://img.shields.io/badge/Updated-2026-12-08-blue.svg)](https://www.alphafic.com)
+[![Daily Update](https://img.shields.io/badge/Updated-2026-12-09-blue.svg)](https://www.alphafic.com)
 
 Welcome to the **AlphaFic Free Web Novels Public Catalog**! This repository is an open index of 360 English web novels across **Werewolf Alpha, Dark Mafia, Billionaire CEO, and Rebirth/Revenge** romance tropes.
 
@@ -13,16 +13,12 @@ Each listing links to the official browser reader and states the current preview
 ---
 
 ## 🔥 Today's Featured Spotlight Novel
-### 📖 [Seven Days to Love Me](https://www.alphafic.com/reader?book=onio_seven_days_to_love_me_706&utm_source=github&utm_medium=daily_spotlight)
-- **Genre & Tropes**: Billionaire Heir • Secret Identity • High-Society Revenge
-- **Author**: Lira
+### 📖 [The Sterlings' Forgotten Daughter](https://www.alphafic.com/reader?book=onio_the_sterlings_forgotten_daughter_707&utm_source=github&utm_medium=daily_spotlight)
+- **Genre & Tropes**: Mafia Don • Forced Contract Marriage • Enemies to Lovers
+- **Author**: Skye
 - **Chapters**: 1-5 Free to Read Online
-- **Storyline**: My broke boyfriend became a billionaire—and married me for revenge.
-He brings women home every night. I bleed from brain cancer.
-He says I left him for money. Truth is, I left so he could succeed.
-Now I have seven days left.
-He’ll learn the truth. On...
-- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_seven_days_to_love_me_706&utm_source=github&utm_medium=daily_spotlight)**
+- **Storyline**: I died in a mental hospital, abandoned by my family. Then I traded away my ability to love for a second chance. Now I watch them destroy themselves without me. But a boy with kind eyes keeps showing up—and I can’t remember why my chest aches every ti...
+- 👉 **[Start Reading Today's Spotlight on AlphaFic Reader ↗](https://www.alphafic.com/reader?book=onio_the_sterlings_forgotten_daughter_707&utm_source=github&utm_medium=daily_spotlight)**
 
 ---
 
